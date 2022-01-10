@@ -15,7 +15,7 @@ PC 플랫폼, 간단한 킬링타임용 게임
 
 # 참여인원
 허경무: 사운드 리소스
-신대성([[https://github.com/Merseong|@Merseong]]): PM 및 기획  
+신대성([@Merseong](https://github.com/Merseong)): PM 및 기획  
 김민수: 메인 프로그래밍  
 유창우: 기획 및 서브 프로그래밍  
 정동윤: 서브 프로그래밍
