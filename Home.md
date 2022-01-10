@@ -14,11 +14,11 @@ PC 플랫폼, 간단한 킬링타임용 게임
 분위기 자체는 고전적 RPG스럽게  
 
 # 참여인원
-허경무: 사운드 리소스  
+허경무([@deltadaddy](https://github.com/deltadaddy)): 사운드 리소스  
 신대성([@Merseong](https://github.com/Merseong)): PM 및 기획  
 김민수([@Kevin Kim](https://github.com/MyBug18)): 메인 프로그래밍  
 유창우([@Changwoo Yoo](https://github.com/changwoolab)): 기획 및 서브 프로그래밍  
-정동윤: 서브 프로그래밍  
-이현진: 서브 프로그래밍  
-최민종: 이미지 리소스  
-윤지현: 기획 및 서브 프로그래밍
+정동윤([@kudave20](https://github.com/kudave20)): 서브 프로그래밍  
+이현진([@leel1257012](https://github.com/leel1257012)): 서브 프로그래밍  
+최민종([@duru100470](https://github.com/duru100470)): 이미지 리소스  
+윤지현([@cse21jh](https://github.com/cse21jh)): 기획 및 서브 프로그래밍
